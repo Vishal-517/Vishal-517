@@ -10,7 +10,7 @@ All migrated repositories retain their original Git history, so you may see comm
 
 I'm continuing to build projects, learn new technologies, and grow as a developer.
 
-**Technologies:** Java | Spring Boot | React.js | MySQL | JavaScript | Git & GitHub
+**Technologies:** Java | Spring Boot | React.js | MySQL | JavaScript | Git & GitHub | CI/CD | Testing tools
 
 ---
 
@@ -18,7 +18,7 @@ I'm continuing to build projects, learn new technologies, and grow as a develope
 
 ### 1. MediAI – AI-Powered Medicine Recommendation System
 - **Tech Stack:** Java, Spring Boot, React.js, MySQL, Spring Security, JWT
-- **GitHub:** [Source Code](https://github.com/Vishal-517/MediAi--backend)
+- **GitHub:** [Source Code](https://github.com/Vishal-517/mediai-backend.git)
 - **Live Demo:** [View Project](https://vishal-mocha.vercel.app/)
 
 ### 2. PrimeChat – Real-Time Chat Application
@@ -38,5 +38,5 @@ I'm continuing to build projects, learn new technologies, and grow as a develope
 
  ### 5. Currency Converter
 - **Tech Stack:** React.js, JavaScript, API Integration
-- **GitHub:** [Source Code](https://github.com/Vishal-517/currencyconverto)
+- **GitHub:** [Source Code](https://github.com/Vishal-517/currencyconvertor.git)
 - **Live Demo:** [View Project](https://currencyconvertor-d92e.vercel.app/)
