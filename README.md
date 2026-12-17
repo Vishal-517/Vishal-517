@@ -2,16 +2,41 @@
 
 Hi, I'm Vishal, a Computer Science Engineering graduate and aspiring Java Full Stack Developer.
 
-**A small note about my GitHub account:**
+**📌 Note About My GitHub Account**
 
-I previously maintained my projects using my college-associated GitHub account (`22p61a0517-oss`). Due to an unexpected account transition, I decided to move my projects to this new GitHub account, **Vishal-517**, to keep all my development work organized in one place.
+I previously maintained my projects using my college GitHub account (`22p61a0517-oss`). Due to an unexpected account transition, I moved my projects to this new account (**Vishal-517**).
 
-As part of this transition, I migrated my existing repositories along with their Git history. Therefore, you may notice commit activity or contributor names associated with my previous GitHub account in some repositories.
+All migrated repositories retain their original Git history, so you may see commits associated with my previous account.
 
-Please note that the original commit history has been preserved during migration.
-
-I'm continuing to learn, build projects, and improve my development skills through this account.
-
-Thank you for visiting my profile! 😊
+I'm continuing to build projects, learn new technologies, and grow as a developer.
 
 **Technologies:** Java | Spring Boot | React.js | MySQL | JavaScript | Git & GitHub
+
+---
+
+## 🚀 My Projects
+
+### 1. MediAI – AI-Powered Medicine Recommendation System
+- **Tech Stack:** Java, Spring Boot, React.js, MySQL, Spring Security, JWT
+- **GitHub:** [Source Code](https://github.com/Vishal-517/MediAi--backend)
+- **Live Demo:** [View Project](https://vishal-mocha.vercel.app/)
+
+### 2. PrimeChat – Real-Time Chat Application
+- **Tech Stack:** Java, Spring Boot, WebSocket, STOMP, MongoDB
+- **GitHub:** [Source Code](https://github.com/Vishal-517/Prime-Chart)
+- **Live Demo:** [View Project](https://primechat-app-frontend.onrender.com/)
+
+### 3. MealSync – Online Food Ordering System
+- **Tech Stack:** React.js, JavaScript, HTML, CSS
+- **GitHub:** [Source Code](https://github.com/Vishal-517/MealSync-Online-Food-Ordering-Ecosystem)
+- **Live Demo:** [View Project](https://meal-sync-online-food-ordering-ecos.vercel.app/)
+
+### 4. Portfolio Website
+- **Tech Stack:** HTML, CSS, JavaScript
+- **GitHub:** [Source Code](https://github.com/Vishal-517/Portfolioo)
+- **Live Demo:** [Visit Portfolio](https://portfolioo-neon-theta.vercel.app/)
+
+ ### 5. Currency Converter
+- **Tech Stack:** React.js, JavaScript, API Integration
+- **GitHub:** [Source Code](https://github.com/Vishal-517/currencyconverto)
+- **Live Demo:** [View Project](https://currencyconvertor-d92e.vercel.app/)
